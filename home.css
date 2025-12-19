@@ -1,0 +1,48 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+body{
+    background-color: aliceblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.container{
+    background-color: white;
+     width: fit-content;
+     padding: 10px;
+     text-align: center;
+     margin-top: 15%;
+}
+.container h2{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-weight: lighter;
+    text-spacing-trim: space-all;
+    color: green;
+}
+
+section{
+    background-color: rgba(159, 158, 157, 0.884);
+    padding: 10px;
+    padding-bottom: 50px;
+}
+
+p{
+    font-size: 1.3em;
+    color: yellow;
+    font-weight: bold;
+}
+
+#by{
+    margin-top: 20px;
+    font-size: 2rem;
+
+}
+
+section h3{
+    margin-top: 20px;
+    color: blue;
+}
